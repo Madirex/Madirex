@@ -58,10 +58,10 @@ Desarrollador de aplicaciones y videojuegos ⚙🕹, escritor 📗.
 
 ## ✍ Últimos posts
 <!-- BLOG-POST-LIST:START -->
+- [Actualización en el diseño de la web](https://www.madirex.com/2026/12/actualizacion-en-el-diseno-de-la-web.html)
 - [MadiSoundboard - Soundboard que mezcla voz con sonidos en un micrófono virtual](https://www.madirex.com/2026/12/madisoundboard-soundboard-que-mezcla.html)
 - [MadiGit - Cliente Git con pestañas &lpar;Fork de Gitnuro&rpar;](https://www.madirex.com/2026/12/madigit-cliente-git-con-pestanas-y.html)
 - [Ya no necesitas adaptarte a la tecnología, la tecnología se adapta a ti](https://www.madirex.com/2026/12/ya-no-necesitas-adaptarte-la-tecnologia.html)
 - [Dog Land 🦴 2013 - 2019 | Programado y diseñado SIN IA](https://www.madirex.com/2026/12/dog-land-2013-2019-programado-y.html)
-- [2021 - Proyecto PhoneLife](https://www.madirex.com/2026/12/2021-proyecto-phonelife.html)
 <!-- BLOG-POST-LIST:END -->
 <a href="https://www.madirex.com/"><img height="20px" width="0px" src="https://i.imgur.com/tsNd9YC_d.webp"/></a>
