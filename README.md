@@ -31,6 +31,10 @@ Desarrollador de aplicaciones y videojuegos ⚙🕹, escritor 📗.
 
 <a href="https://dojo.madirex.com/"><img height="60px" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjLnAsDYZx8LLbs4ZoOHeKNGO7gzCe2iND_r19oeq_FZHFwnLZlwgr5Vnet8qFjqvVgfstcmb47JBQflwAHpGdVO_8losbpXpVf2rxD40rTkgkUj4mduYralpXrghYew95eZfQmJRJQgV8Ksnw8hShgaUEZyYYd-zkwvIV0A1WQZ88UrGOiu0bjm8jkKLYv/s770/Kaidojo.png"/></a>
 
+<a href="https://www.madirex.com/search/label/MadiGit?&amp;max-results=12"><img height="60px" src="images/MadiGit.png" alt="MadiGit"/></a>
+
+<a href="https://www.madirex.com/search/label/MadiSoundBoard?&amp;max-results=12"><img height="60px" src="images/MadiSoundboard.png" alt="MadiSoundBoard"/></a>
+
 <a href="https://www.madirex.com/"><img height="20px" width="0px" src="https://i.imgur.com/tsNd9YC_d.webp"/></a>
 
 ## 🎮 Mis Videojuegos
